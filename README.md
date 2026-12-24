@@ -49,7 +49,7 @@ For persitent profiles or saving downloaded files, you can mount volumes like
       - .Downloads:/root/Downloads #General download folder used by all browsers
       - .Firefox:/root/.mozilla #Firefox profile
       - .Chromium:/root/.config/chromium #Chromium profile
-      - .Brave:/root/BraveSoftware #Brave profile
+      - .Brave:/root/.config/BraveSoftware/Brave-Browser #Brave profile
       - .Chrome:/root/.config/google-chrome #Chrome profile
       - .Edge:/root/.config/microsoft-edge #Edge profile
   ```
